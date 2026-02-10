@@ -11,7 +11,7 @@ import torch
 
 # ========================== Paths ==========================
 # Google Colab / Drive path
-PROJECT_ROOT = "/content/drive/MyDrive/financialsentiment/financialsentiment"
+PROJECT_ROOT = "/content/drive/MyDrive/financialsentiment"
 DATA_DIR = os.path.join(PROJECT_ROOT, "FinancialPhraseBank")
 ALL_DATA_CSV = os.path.join(PROJECT_ROOT, "all-data.csv")
 OUTPUT_DIR = os.path.join(PROJECT_ROOT, "outputs")

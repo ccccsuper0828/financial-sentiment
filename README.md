@@ -245,7 +245,7 @@ financialsentiment/
 
 1. **Upload the project** to Google Drive at:
    ```
-   /content/drive/MyDrive/financialsentiment/financialsentiment/
+   /content/drive/MyDrive/financialsentiment/
    ```
 
 2. **Open the notebook** in Colab:
