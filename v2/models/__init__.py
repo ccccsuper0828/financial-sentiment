@@ -1,0 +1,1 @@
+from .sentiment_model_v2 import FinSentimentMoEModelV2

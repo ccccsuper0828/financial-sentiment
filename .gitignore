@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Outputs (generated at runtime)
+outputs/
+
+# Environment
+.env
+.venv/
+env/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Large files
+*.zip
+*.tar.gz
+*.pt
+*.bin
+
+# Reference notebooks (not part of the project)
+fine-tune-llama-2-for-sentiment-analysis.ipynb
+sentiment-analysis-on-financial-news-with-m-3f933e.ipynb
+main copy.ipynb
+SentimentAnalysisOfNews.pdf
+outputs-*.zip
+
+# Previous run output copies
+outputs copy/
