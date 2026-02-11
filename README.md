@@ -445,18 +445,6 @@ The dataset has imbalanced class distribution (Neutral >> Positive > Negative). 
 
 ---
 
-## References
-
-1. Araci, D. (2019). [FinBERT: Financial Sentiment Analysis with Pre-Trained Language Models](https://arxiv.org/abs/1908.10063)
-2. Lin, T. et al. (2017). [Focal Loss for Dense Object Detection](https://arxiv.org/abs/1708.02002) (ICCV 2017)
-3. Shazeer, N. et al. (2017). [Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer](https://arxiv.org/abs/1701.06538)
-4. Peters, M. et al. (2018). [Deep Contextualized Word Representations](https://arxiv.org/abs/1802.05365) (NAACL 2018) — ELMo / layer fusion
-5. Khosla, P. et al. (2020). [Supervised Contrastive Learning](https://arxiv.org/abs/2004.11362) (NeurIPS 2020) — SupCon
-6. Wu, L. et al. (2021). [R-Drop: Regularized Dropout for Neural Networks](https://arxiv.org/abs/2106.14448) (NeurIPS 2021) — R-Drop
-7. Malo, P. et al. (2014). [Good Debt or Bad Debt: Detecting Semantic Orientations in Economic Texts](https://arxiv.org/abs/1307.5336) — FinancialPhraseBank dataset
-
----
-
 ## License
 
 This project is for academic purposes (CDS525 Group Project).
